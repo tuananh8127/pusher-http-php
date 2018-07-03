@@ -2,3 +2,5 @@ composer.lock
 phpunit.xml
 test/config.php
 vendor
+config.bat
+node_modules
